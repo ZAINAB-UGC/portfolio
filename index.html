@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ZAINAB — Créatrice UGC | Portfolio</title>
+  <meta name="description" content="ZAINAB_UGC — Créatrice UGC marocaine. Reels, TikToks et publicités UGC percutantes qui convertissent. Travaillons ensemble !" />
+  <meta name="theme-color" content="#0f1220" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+  <header class="site-header" role="banner">
+    <a class="logo" href="#" aria-label="Accueil">
+      <svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0%" stop-color="#00bfa6"/><stop offset="100%" stop-color="#f5a524"/></linearGradient></defs>
+        <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#g)" stroke-width="3"/>
+        <text x="50%" y="56%" text-anchor="middle" font-family="Inter, system-ui" font-size="28" font-weight="800" fill="#fff">Z</text>
+      </svg>
+      <span>ZAINAB<span class="accent">_UGC</span></span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <button class="nav__toggle" aria-expanded="false" aria-controls="navlist">☰</button>
+      <ul id="navlist" class="nav__list">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">À propos</a></li>
+        <li><a href="#pricing">Forfaits</a></li>
+        <li><a href="#contact" class="cta">Travailler avec moi</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <h1>
+            <span class="eyebrow">Créatrice UGC • Maroc</span>
+            <span class="title"><span>Je crée du</span><span class="typing">contenu percutant</span><span>pour les marques</span></span>
+          </h1>
+          <p class="lead">Vidéos TikTok, Reels et publicités UGC bilingues (FR/EN) qui convertissent.</p>
+          <div class="buttons">
+            <a class="btn btn--primary" href="#contact">Travailler avec moi</a>
+            <button class="btn btn--ghost" id="openReel" type="button">Voir mon showreel</button>
+          </div>
+        </div>
+        <div class="hero__visual reveal">
+          <div class="phone">
+            <div class="phone__screen">
+              <div class="yt">
+                <!-- Hero Short autoplay muted loop -->
+                <iframe src="https://www.youtube.com/embed/I2ZZmAYhdME?rel=0&modestbranding=1&playsinline=1&autoplay=1&mute=1&loop=1&playlist=I2ZZmAYhdME" title="Showreel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="divider" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,64L48,74.7C96,85,192,107,288,106.7C384,107,480,85,576,85.3C672,85,768,107,864,112C960,117,1056,107,1152,96C1248,85,1344,75,1392,69.3L1440,64L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z" fill="currentColor"/></svg>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <header class="section__head reveal"><h2>Services</h2><p>UGC authentique adapté à la culture marocaine et aux audiences internationales.</p></header>
+        <div class="cards">
+          <article class="card reveal"><h3>Publicités UGC</h3><p>Publicités courtes orientées hook pour TikTok & Reels.</p></article>
+          <article class="card reveal"><h3>Démos produit</h3><p>Démos produit avec storytelling clair et friendly.</p></article>
+          <article class="card reveal"><h3>Unboxing</h3><p>ASMR + premières impressions honnêtes.</p></article>
+          <article class="card reveal"><h3>Voix off</h3><p>Voix off propre en FR/EN avec nuances marocaines.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO (carrousel taille identique aux tuiles de la grille) -->
+    <section id="portfolio" class="section alt">
+      <div class="container">
+        <header class="section__head reveal"><h2>Portfolio</h2><p>Galerie vidéo en carrousel — même taille que les tuiles de la grille.</p></header>
+
+        <div class="reel-carousel" data-carousel="reels" role="region" aria-label="Galerie vidéo">
+          <button class="reel-nav prev" type="button" aria-label="Précédent">‹</button>
+
+          <div class="reel-viewport">
+            <div class="reel-track">
+              <div class="reel-slide">
+                <figure class="tile">
+                  <div class="yt"><iframe src="https://www.youtube.com/embed/8keSYEeoy4o?rel=0&modestbranding=1&playsinline=1" title="UGC Short 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <figcaption>UGC Short 1</figcaption>
+                </figure>
+              </div>
+              <div class="reel-slide">
+                <figure class="tile">
+                  <div class="yt"><iframe src="https://www.youtube.com/embed/NZETTTNbqdk?rel=0&modestbranding=1&playsinline=1" title="UGC Short 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <figcaption>UGC Short 2</figcaption>
+                </figure>
+              </div>
+              <div class="reel-slide">
+                <figure class="tile">
+                  <div class="yt"><iframe src="https://www.youtube.com/embed/nQAmoq-Fx4I?rel=0&modestbranding=1&playsinline=1" title="UGC Short 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <figcaption>UGC Short 3</figcaption>
+                </figure>
+              </div>
+              <div class="reel-slide">
+                <figure class="tile">
+                  <div class="yt"><iframe src="https://www.youtube.com/embed/eEKjtV2NJDo?rel=0&modestbranding=1&playsinline=1" title="UGC Short 4" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <figcaption>UGC Short 4</figcaption>
+                </figure>
+              </div>
+              <div class="reel-slide">
+                <figure class="tile">
+                  <div class="yt"><iframe src="https://www.youtube.com/embed/R1yiasPYCK4?rel=0&modestbranding=1&playsinline=1" title="UGC Short 5" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+                  <figcaption>UGC Short 5</figcaption>
+                </figure>
+              </div>
+            </div>
+          </div>
+
+          <button class="reel-nav next" type="button" aria-label="Suivant">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="section stats"><div class="container"><ul class="kpis"><li class="reveal"><span class="num" data-count="120">0</span><span>+ projets</span></li><li class="reveal"><span class="num" data-count="4.8">0</span><span>/5 note moyenne</span></li><li class="reveal"><span class="num" data-count="30">0</span><span>+ marques</span></li><li class="reveal"><span class="num" data-count="2">0</span><span> ans de création</span></li></ul></div></section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section"><div class="container grid-2"><div class="reveal"><h2>À propos de Zainab</h2><p>Salam ! Je suis Zainab, créatrice UGC marocaine passionnée par la beauté, le lifestyle et le storytelling produit.</p><p>Je crée du contenu social‑native en français et en anglais, pour le Maroc et à l’international.</p><ul class="ticks"><li>Délais rapides (3–5 jours)</li><li>Lumière studio & naturelle</li><li>Scripts & hooks on‑brand</li></ul></div><div class="reveal"><div class="about__card"><img src="assets/img/portrait.svg" alt="Portrait de Zainab" /><div class="about__badge">🇲🇦 Maroc • FR / EN</div></div></div></div></section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section alt"><div class="container"><header class="section__head reveal"><h2>Forfaits</h2><p>Choisissez un forfait ou demandez un devis sur mesure.</p></header><div class="pricing"><article class="price reveal"><h3>Starter</h3><p class="price__amt">$<span>150</span></p><ul><li>1 vidéo UGC 15–30s</li><li>Montage basique + sous-titres</li><li>1 retouche</li></ul></article><article class="price featured reveal"><h3>Growth</h3><p class="price__amt">$<span>350</span></p><ul><li>3 vidéos UGC</li><li>Hooks A/B + sous-titres</li><li>2 retouches</li></ul></article><article class="price reveal"><h3>Pro</h3><p class="price__amt">$<span>650</span></p><ul><li>5 vidéos UGC</li><li>+ 10 photos lifestyle</li><li>Droits d’utilisation inclus</li></ul></article></div></div></section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section"><div class="container"><header class="section__head reveal"><h2>Avis des marques</h2></header><div class="carousel" role="region" aria-label="Témoignages"><div class="slide active"><blockquote>« Du contenu authentique et performant. Notre CPA a baissé immédiatement. »</blockquote><cite>— Amina, marque beauté</cite></div><div class="slide"><blockquote>« Excellents scripts, montages propres et délais rapides. »</blockquote><cite>— Youssef, fondateur DTC</cite></div><div class="slide"><blockquote>« Compréhension parfaite des nuances de l’audience marocaine. »</blockquote><cite>— Salma, marketing lead</cite></div><button class="carousel__ctrl prev" aria-label="Précédent">‹</button><button class="carousel__ctrl next" aria-label="Suivant">›</button></div></div></section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact"><div class="container grid-2"><div class="reveal"><h2>Créons ensemble !</h2><p>Parlez-moi de votre produit et de vos objectifs. Réponse sous 24h.</p><ul class="contact__links"><li><a href="mailto:hello@example.com?subject=UGC%20Collab%20Inquiry" class="link">✉️ hello@example.com</a></li><li><a href="https://wa.me/212600000000" class="link">💬 WhatsApp</a></li><li><a href="#" class="link">📸 Instagram</a></li></ul></div><form class="form reveal" action="https://formspree.io/f/your-id" method="POST"><label><span>Votre nom</span><input name="name" required /></label><label><span>Email</span><input name="email" type="email" required /></label><label><span>Marque / Société</span><input name="brand" /></label><label><span>Budget</span><select name="budget"><option value="150-350">$150–350</option><option value="350-650">$350–650</option><option value="650+">$650+</option></select></label><label><span>Détails du projet</span><textarea name="message" rows="4" required></textarea></label><button class="btn btn--primary" type="submit">Envoyer</button><p class="micro">En envoyant, vous acceptez d’être contacté(e) à propos de ce projet.</p></form></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© <span id="year"></span> ZAINAB_UGC • Tous droits réservés.</p></div></footer>
+
+  <dialog id="reelModal"><div class="modal__content"><button class="modal__close" aria-label="Fermer" type="button">✕</button><div class="modal__video"><div class="yt" style="aspect-ratio:16/9"><iframe src="https://www.youtube.com/embed/I2ZZmAYhdME?rel=0&modestbranding=1&playsinline=1" title="Showreel" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div></div></div></dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
